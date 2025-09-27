@@ -43,10 +43,6 @@ class MainActivity : AppCompatActivity() {
         var locationManager:LocationManager?=null
         var locationListener:LocationListener?=null
 
-
-
-
-        
                 val locationManager = this.getSystemService(LOCATION_SERVICE) as LocationManager
 
                 val provider =   locationManager.getProvider(LocationManager.GPS_PROVIDER)
